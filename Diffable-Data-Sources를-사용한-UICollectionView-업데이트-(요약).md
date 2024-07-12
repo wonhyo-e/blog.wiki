@@ -1,3 +1,6 @@
+원본
+[Apple Updating Collection Views Using Diffable Data Sources](https://developer.apple.com/documentation/uikit/views_and_controls/collection_views/updating_collection_views_using_diffable_data_sources)
+
 ### 컬렉션 뷰 데이터 관리
 
 #### 개요
