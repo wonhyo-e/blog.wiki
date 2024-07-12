@@ -256,6 +256,11 @@ graph TD
     G -->|posts selected recipes change| F
     G -->|displays recipe details| H[RecipeDetailViewController]
 
+    H -->|requests recipe data| A
+    G -->|provides recipe data| H
+    H -->|updates UI| H
+    H -->|listens for notifications| F
+
     subgraph Recipe Handling
         E
         G
