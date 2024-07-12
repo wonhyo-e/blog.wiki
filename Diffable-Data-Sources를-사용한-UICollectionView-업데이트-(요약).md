@@ -234,3 +234,17 @@ private func createSnapshotOfStandardItems() -> NSDiffableDataSourceSectionSnaps
 #### 권장 사항
 - 데이터 소스는 가능한 한 식별자로 채우는 것이 좋습니다.
 - 식별자가 중요하지 않은 간단한 사용 사례에만 데이터 구조를 사용하세요.
+
+```mermaid
+graph TD
+    A[DataStore] -->|provides data| B[UICollectionViewDiffableDataSource]
+    B -->|populates| C[UICollectionView]
+    C -->|displays| D[UICollectionViewCell]
+    E[RecipeListViewController] -->|configures| B
+    E -->|triggers data load| A
+    E -->|updates snapshot| B
+    B -->|updates collection view| C
+    E -->|listens for notifications| F[NotificationCenter]
+    F -->|notifies changes| E
+    E -->|handles changes| B
+```
