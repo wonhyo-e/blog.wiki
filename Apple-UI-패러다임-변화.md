@@ -3,10 +3,9 @@
 - 2008년 iOS SDK와 함께 Cocoa Touch Framework의 일부로 공개
 - Cocoa (Touch) Framework
   - AppKit(UIKit), Foundation, CoreData, CoreAnimation, etc
-  - <img width="600" src="https://media.oss.navercorp.com/user/4078/files/c7c343dd-bd26-47d7-a6c5-4173273035de">
 - Objective-C Runtime을 기반으로 동작
 - Objective-C 최상위 클래스인 NSObject를 상속
-![image](https://media.oss.navercorp.com/user/4078/files/d05b1830-a2b9-4926-93e8-950ccccf4c21)
+
 
 
 ### WWDC 2018 A Tour of UICollectionView
@@ -16,7 +15,6 @@
   - Delegate: 하이라이팅, 선택, 표시 이벤트 등
 - DataSource의 3가지 핵심 동작은 간단하고 직관적
   - 섹션의 수, 섹션 내 아이템의 수, 화면에 표시할 셀 
-<img width="600" src="https://media.oss.navercorp.com/user/4078/files/03f8ad98-ea7c-437f-a16e-c74f71c1968e">
 
 - `performBatchUpdates(_:completion:)`
   - DataSource, UICollectionView, 애니메이션 업데이트를 한 번에 처리하는 클로저
@@ -34,7 +32,6 @@
 
 - Apple says 'UICollectionView 잘 이해하고 쓰시면서 awesome한 앱 많이 만들어주세요'
 - 하지만 현실의 앱은 복잡해져가고, DataSource를 다루는 Controller의 일도 너무 많아짐
-<img width="600" alt="Screenshot 2024-04-12 at 09 27 17" src="https://media.oss.navercorp.com/user/4078/files/f9626845-b99d-4824-85ea-271edd5cf912">
 
   - 문제 해결을 위해 열심히 코드도 읽고 구글링도 해보지만 결국 `reloadData()`의 유혹에 빠지게됨
   - 문제의 원인은 Source of truth
