@@ -247,4 +247,29 @@ graph TD
     E -->|listens for notifications| F[NotificationCenter]
     F -->|notifies changes| E
     E -->|handles changes| B
+    
+    G[RecipeSplitViewController] -->|provides selected recipes| E
+    E -->|requests recipes| G
+    G -->|fetches data| A
+    G -->|listens for notifications| F
+    F -->|notifies changes| G
+    G -->|posts selected recipes change| F
+    G -->|displays recipe details| H[RecipeDetailViewController]
+
+    subgraph Recipe Handling
+        E
+        G
+        H
+    end
+
+    subgraph Data Handling
+        A
+        B
+        C
+        D
+    end
+
+    subgraph Notifications
+        F
+    end
 ```
